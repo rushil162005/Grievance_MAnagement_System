@@ -6,7 +6,7 @@ module.exports = {
   port: process.env.PORT || 5000,
   
   // Database
-  mongoUri: process.env.MONGODB_URI || 'mongodb://localhost:27017/grievance_portal',
+  mongoUri: process.env.MONGODB_URI || process.env.MONGO_URI || 'mongodb://localhost:27017/grievance_portal',
   
   // JWT
   jwtSecret: process.env.JWT_SECRET || 'fallback-secret-change-in-production',
